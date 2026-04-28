@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Macon County services including bill payment, permits, records, and request forms.">
+  <meta name="keywords" content="Macon County services, bills, permits, records">
+  <meta name="author" content="Macon County Website Redesign">
+  <title>Macon County NC | Services</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <img src="images/logo.png" alt="Macon County logo">
+    <h1>Services</h1>
+    <p>County forms, requests, and online resources</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <a href="index.html">Home</a>
+
+    <details>
+      <summary>Government</summary>
+      <ul>
+        <li><a href="government.html">Overview</a></li>
+        <li><a href="government.html#commissioners">Commissioners</a></li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Services</summary>
+      <ul>
+        <li><a href="services.html">Overview</a></li>
+        <li><a href="#payments">Pay Bills</a></li>
+        <li><a href="#permits">Permits</a></li>
+        <li><a href="#records">Records</a></li>
+      </ul>
+    </details>
+
+    <a href="residents.html">Residents</a>
+    <a href="visitors.html">Visitors</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="section">
+      <h2>County Services Overview</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. This page groups the most common services so users can find important county tasks quickly.</p>
+    </section>
+
+    <section class="section grid">
+      <article class="card" id="payments">
+        <h3>Pay Bills</h3>
+        <img src="images/picture1.jpg" alt="Online bill payment service">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum id orci porta dapibus.</p>
+
+        <form>
+          <!-- Form field-->
+          <label for="account-number">Account Number</label>
+          <input id="account-number" type="text" required>
+
+          <label for="bill-type">Bill Type</label>
+          <select id="bill-type" required>
+            <option value="">Select one</option>
+            <option>Property Tax</option>
+            <option>Utilities</option>
+            <option>Other</option>
+          </select>
+
+          <button type="submit">Continue</button>
+        </form>
+      </article>
+
+      <article class="card" id="permits">
+        <h3>Permits & Applications</h3>
+        <img src="images/picture2.jpg" alt="Permit application paperwork">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+        <form>
+          <!-- Permit request-->
+          <label for="permit-name">Project Name</label>
+          <input id="permit-name" type="text" required>
+
+          <label for="permit-type">Permit Type</label>
+          <select id="permit-type" required>
+            <option value="">Select one</option>
+            <option>Building Permit</option>
+            <option>Zoning Permit</option>
+            <option>Business License</option>
+          </select>
+
+          <button type="submit">Apply</button>
+        </form>
+      </article>
+
+      <article class="card" id="records">
+        <h3>Public Records</h3>
+        <img src="images/picture3.jpg" alt="Public records files">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sagittis ipsum. Praesent mauris.</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Additional Service Information</h2>
+      <div class="layout">
+        <aside class="sidebar">
+          <h3>Service Categories</h3>
+          <ul>
+            <li>Payments</li>
+            <li>Permits</li>
+            <li>Records</li>
+            <li>Health</li>
+            <li>Public Works</li>
+          </ul>
+        </aside>
+
+        <div class="main-content">
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras ultricies ligula sed magna dictum porta. Donec sollicitudin molestie malesuada.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Macon County</p>
+  </footer>
+
+</body>
+</html>
